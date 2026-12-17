@@ -1,0 +1,11 @@
+# Copy to terraform.tfvars and fill in values from your own tenancy.
+tenancy_ocid   = "ocid1.tenancy.oc1..example"
+region         = "ap-mumbai-1"
+compartment_id = "ocid1.tenancy.oc1..example"
+
+namespace_name        = "Operations"
+namespace_description = "Shared tagging standard used for cost attribution and ownership review."
+
+cost_center_values  = ["CC-100", "CC-200", "CC-300"]
+default_cost_center = "CC-100"
+require_cost_center = true
