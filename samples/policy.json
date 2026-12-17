@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "case_sensitive": false,
+  "freeform_allowed": false,
+  "rules": [
+    {
+      "id": "cost-center-required",
+      "keyspace": "Operations",
+      "key": "CostCenter",
+      "severity": "critical",
+      "required": true,
+      "allowed_values": ["CC-100", "CC-200", "CC-300"]
+    },
+    {
+      "id": "owner-required",
+      "keyspace": "Operations",
+      "key": "Owner",
+      "severity": "high",
+      "required": true
+    },
+    {
+      "id": "environment-on-data-services",
+      "keyspace": "Operations",
+      "key": "Environment",
+      "severity": "high",
+      "required": true,
+      "allowed_values": ["prod", "staging", "dev"],
+      "applies_to": ["compute_instance", "autonomous_database", "data_flow_application"]
+    },
+    {
+      "id": "retention-on-buckets",
+      "keyspace": "Records",
+      "key": "RetentionDays",
+      "severity": "medium",
+      "required": true,
+      "allowed_values": ["30", "90", "365"],
+      "applies_to": ["objectstorage_bucket"]
+    },
+    {
+      "id": "review-owner-on-active-only",
+      "keyspace": "Governance",
+      "key": "Reviewer",
+      "severity": "low",
+      "required": true,
+      "lifecycle_states": ["ACTIVE"]
+    }
+  ]
+}
