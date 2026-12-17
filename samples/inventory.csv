@@ -1,0 +1,13 @@
+resource_id,resource_type,compartment,lifecycle_state,defined_tags,freeform_tags
+ocid1.instance.oc1..a1,compute_instance,platform-prod,ACTIVE,Operations.CostCenter=CC-100;Operations.Owner=payments;Operations.Environment=prod;Governance.Reviewer=secops,
+ocid1.instance.oc1..a2,compute_instance,platform-prod,ACTIVE,Operations.CostCenter=CC-999;Operations.Owner=payments;Operations.Environment=prod;Governance.Reviewer=secops,
+ocid1.instance.oc1..a3,compute_instance,platform-dev,ACTIVE,Operations.Owner=payments;Operations.Environment=dev;Governance.Reviewer=secops,team=payments
+ocid1.autonomousdatabase.oc1..a4,autonomous_database,data-prod,ACTIVE,Operations.CostCenter=CC-200;Operations.Owner=data;Operations.Environment=production;Governance.Reviewer=dataops,
+ocid1.bucket.oc1..a5,objectstorage_bucket,data-prod,ACTIVE,Operations.CostCenter=CC-200;Operations.Owner=data;Records.RetentionDays=90;Governance.Reviewer=dataops,
+ocid1.bucket.oc1..a6,objectstorage_bucket,data-prod,ACTIVE,Operations.CostCenter=CC-200;Operations.Owner=data;Records.RetentionDays=7;Governance.Reviewer=dataops,
+ocid1.dataflowapplication.oc1..a7,data_flow_application,data-prod,ACTIVE,Operations.CostCenter=CC-300;Operations.Owner=data;Operations.Environment=staging;Governance.Reviewer=dataops,owner_email=data@example.com
+ocid1.instance.oc1..a8,compute_instance,platform-prod,TERMINATED,Operations.CostCenter=CC-100;Operations.Owner=payments;Operations.Environment=prod,
+ocid1.function.oc1..a9,functions_function,platform-dev,ACTIVE,Operations.CostCenter=CC-100;Operations.Owner=platform;Governance.Reviewer=secops;Legacy.BillingCode=OLD-7,
+ocid1.instance.oc1..a10,compute_instance,platform-prod,ACTIVE,Operations.CostCenter=CC-100;Operations.Owner=payments;Operations.Environment=prod;Governance.Reviewer=secops;Operations.Team=payments,
+ocid1.instance.oc1..a11,compute_instance,platform-prod,ACTIVE,Operations.CostCenter=CC-100;Operations.Owner;Operations.Environment=prod;Governance.Reviewer=secops,
+ocid1.autonomousdatabase.oc1..a12,autonomous_database,data-prod,ACTIVE,Operations.CostCenter=cc-200;Operations.Owner=data;Operations.Environment=PROD;Governance.Reviewer=dataops,
